@@ -34,43 +34,21 @@ I am a 2026 B.E. graduate in Artificial Intelligence and Machine Learning. I enj
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
-**AI, Machine Learning & Computer Vision**
+**Generative AI & Agentic AI**
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![Ultralytics YOLO](https://img.shields.io/badge/Ultralytics_YOLO-111F68?style=flat)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![EasyOCR](https://img.shields.io/badge/EasyOCR-4B5563?style=flat)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+LLMs · Generative AI · AI Agents · Agentic Workflows (agents, tasks, tools) · CrewAI · Groq LLaMA 3.1 · Prompt Engineering · LLM APIs
 
-**Generative AI, LLMs & Orchestration**
+**AI / Machine Learning**
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat)
-![LangGraph](https://img.shields.io/badge/LangGraph-2563EB?style=flat)
-![CrewAI](https://img.shields.io/badge/CrewAI-20232A?style=flat)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat)
-![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-5B4BDB?style=flat)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+Machine Learning · Deep Learning · Neural Networks · TensorFlow · Computer Vision · OpenCV · Model Evaluation
 
-**Backend, Frontend & Data**
+**Data & Integration**
 
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat)
-![PyMySQL](https://img.shields.io/badge/PyMySQL-4479A1?style=flat)
-![REST API](https://img.shields.io/badge/REST_API-0F766E?style=flat)
-![PyPDF](https://img.shields.io/badge/PyPDF-6B7280?style=flat)
+Data Preprocessing · Exploratory Analysis · REST APIs · Flask · MySQL · SQLite
 
-**Supporting Tools & Libraries**
+**Frontend & Development Tools**
 
-Pydantic · python-dotenv · Google Speech Recognition · pyttsx3 · PyAudio · Axios · Framer Motion · React Router · Lucide React · Pytest · Git · GitHub
+React.js · Angular · HTML · CSS · Git · GitHub · VS Code
 
 ---
 
@@ -80,7 +58,7 @@ Pydantic · python-dotenv · Google Speech Recognition · pyttsx3 · PyAudio · 
 
 An assistive wearable-computing project designed to help visually impaired users understand their surroundings. The system detects objects, estimates distance and direction, reads visible text, and provides spoken feedback. Voice commands let users switch between navigation and reading modes.
 
-**Technologies:** Python · Ultralytics YOLOv10 · OpenCV · EasyOCR · TensorFlow · PyTorch · scikit-learn · NumPy · Google Speech Recognition · pyttsx3 · PyAudio · Ultrasonic sensing
+**Technologies:** Python · OpenCV · Computer Vision · Machine Learning
 
 [View source code](https://github.com/Mhdsafiq/blind-people)
 
@@ -91,19 +69,6 @@ An assistive wearable-computing project designed to help visually impaired users
 - **First Place — Paper Presentation, NEC Techfest 2K25:** Department of Mechanical Engineering, National Engineering College, 14–15 March 2025.
 - **Technology Whiz Award 2024–2025:** Recognition recorded in the project's documentation.
 
-**Project showcase**
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Mhdsafiq/blind-people/main/images/team-exhibition.webp" alt="Project team at the SRISHTI 2025 exhibition" width="720">
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Mhdsafiq/blind-people/main/images/project-showcase.webp" alt="Object Detection and Learning Assistant for Blinds project showcase" width="720">
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Mhdsafiq/blind-people/main/images/technology-whiz-award.webp" alt="Technology Whiz Award 2024–2025" width="520">
-</p>
 
 ### 2. MemoryCare AI — Customer Support Assistant
 
@@ -125,7 +90,7 @@ A privacy-focused PDF question-answering application that runs locally. It inges
 
 A multi-agent code-generation application that accepts programming and problem-solving tasks and produces executable, optimized code. CrewAI agents coordinate the generation workflow using a Groq-hosted language model.
 
-**Technologies:** Python · CrewAI · Groq · GPT-OSS 20B
+**Technologies:** Python · CrewAI · Groq LLaMA 3.1 · LLM APIs · Agent-Based Architecture · Prompt Engineering
 
 [View source code](https://github.com/Mhdsafiq/code-crafter)
 
@@ -133,7 +98,7 @@ A multi-agent code-generation application that accepts programming and problem-s
 
 An agriculture-focused AI project for crop-yield prediction and fertilizer recommendations, with a React-based frontend and a separate backend service.
 
-**Technologies:** Python · TensorFlow · Flask · REST API · React · JavaScript · Vite · Axios · Framer Motion · React Router · Lucide React
+**Technologies:** React.js · Python · Flask · TensorFlow · REST APIs · MySQL · SQLite
 
 **Repositories:** [Frontend](https://github.com/Mhdsafiq/smartagri-frontend) · [Backend](https://github.com/Mhdsafiq/smartagri-backend)
 
