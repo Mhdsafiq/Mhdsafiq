@@ -66,11 +66,11 @@ An agriculture-focused project for crop prediction and fertilizer recommendation
 
 **Repositories:** [Frontend](https://github.com/Mhdsafiq/smartagri-frontend) · [Backend](https://github.com/Mhdsafiq/smartagri-backend)
 
-### 4. Document-based RAG
-A local document question-answering project that retrieves relevant content from user-provided files and uses it to ground responses.
+### 4. Private RAG Document Assistant
+A privacy-focused PDF question-answering application built with Streamlit, LangChain, Ollama, and ChromaDB. It runs locally, retrieves relevant passages, and returns answers with source-file and page citations.
 
-**Technologies:** Python · RAG  
-[View source code](https://github.com/Mhdsafiq/RAG)
+**Technologies:** Python · LangChain · Ollama · ChromaDB · Streamlit · PyPDF  
+[View source code](https://github.com/Mhdsafiq/RAG) · [Application screenshot](https://github.com/Mhdsafiq/RAG/blob/main/images/rag-dashboard.webp)
 
 ## GitHub Activity
 
